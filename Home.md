@@ -19,9 +19,11 @@ to this project or any of the related projects licenses.
 
 ## How to contribute translations
 
-* Clone this project.
+* Create a [Fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo) of this repository.
+* [Clone](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) the project fork to a local copy on your computer.
 * Make your changes or additions.
-* Issue a Pull Request.
+* [Commit and push](https://docs.github.com/en/desktop/making-changes-in-a-branch/committing-and-reviewing-changes-to-your-project-in-github-desktop) your changes back to your fork.
+* Issue a [Pull Request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request).
 * We will review your Pull request and may request changes.
 * Once accepted, we will merge your changes.
 
@@ -31,5 +33,5 @@ If your translations are for a program that is actively maintained by its creato
 
 There are two main types of translations in this project.
 
-* Program Translations
-* Package Metadata Translations
+* [Program Translations](Program-Translations)
+* [Metadata Translations](Metadata-Translations)
